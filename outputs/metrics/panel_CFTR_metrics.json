@@ -1,0 +1,15 @@
+{
+  "panel": "CFTR",
+  "threshold": 0.5533,
+  "oof_auc": 0.8894,
+  "macro_f1": 0.8355,
+  "f1_neg": 0.7391,
+  "f1_pos": 0.9318,
+  "best_params": {
+    "iterations": 110,
+    "depth": 6,
+    "l2_leaf_reg": 12.654196971205904,
+    "learning_rate": 0.018891200276189398,
+    "bagging_temperature": 0.18182496720710062
+  }
+}
